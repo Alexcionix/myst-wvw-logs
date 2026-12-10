@@ -5,9 +5,44 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.9"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261209-210427-mcn2",
+      "title": "Durgadurg, Sho Long I Tripped",
+      "commanders": [
+        "Durgadurg",
+        "Sho Long I Tripped"
+      ],
+      "guild": {
+        "id": "A8FD5C4C-1602-4F24-8246-7B2DB1497E34",
+        "name": "Adventures In The Myst",
+        "tag": "Myst"
+      },
+      "dateStart": "2026-12-10T02:04:27.000Z",
+      "dateEnd": "2026-12-10T02:59:21.102Z",
+      "dateLabel": "12/9/2026, 9:04:27 PM - 12/9/2026, 9:59:21 PM",
+      "url": "https://Alexcionix.github.io/myst-wvw-logs/?report=20261209-210427-mcn2",
+      "publishedBy": "Alexcionix",
+      "summary": {
+        "borderlandsPct": 0.3,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 21,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 9,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 23
+      }
+    },
     {
       "id": "20261024-203759-k118",
       "title": "Durgadurg",
