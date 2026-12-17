@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261216-211218-qlwi",
+      "title": "Durgadurg",
+      "commanders": [
+        "Durgadurg"
+      ],
+      "guild": {
+        "id": "A8FD5C4C-1602-4F24-8246-7B2DB1497E34",
+        "name": "Adventures In The Myst",
+        "tag": "Myst"
+      },
+      "dateStart": "2026-12-17T02:12:18.000Z",
+      "dateEnd": "2026-12-17T02:58:18.322Z",
+      "dateLabel": "12/16/2026, 9:12:18 PM - 12/16/2026, 9:58:18 PM",
+      "url": "https://alexcionix.github.io/myst-wvw-logs/?report=20261216-211218-qlwi",
+      "publishedBy": "Alexcionix",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 28,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261215-204623-of2t",
       "title": "Dynamite Funbags",
       "commanders": [
