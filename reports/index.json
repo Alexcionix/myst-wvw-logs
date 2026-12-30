@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.1"
   },
   "entries": [
+    {
+      "id": "20261229-205127-env7",
+      "title": "Sho Long I Tripped",
+      "commanders": [
+        "Sho Long I Tripped"
+      ],
+      "guild": {
+        "id": "A8FD5C4C-1602-4F24-8246-7B2DB1497E34",
+        "name": "Adventures In The Myst",
+        "tag": "Myst"
+      },
+      "dateStart": "2026-12-30T01:51:27.000Z",
+      "dateEnd": "2026-12-30T02:48:48.465Z",
+      "dateLabel": "12/29/2026, 8:51:27 PM - 12/29/2026, 9:48:48 PM",
+      "url": "https://alexcionix.github.io/myst-wvw-logs/?report=20261229-205127-env7",
+      "publishedBy": "Alexcionix",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 24,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 14
+      }
+    },
     {
       "id": "20261217-203612-50oe",
       "title": "Sho Long I Tripped",
